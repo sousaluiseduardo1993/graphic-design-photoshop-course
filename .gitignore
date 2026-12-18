@@ -1,0 +1,41 @@
+# Configuração e dados particulares
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+*.csv
+*.xmp
+*.zip
+*.rar
+*.7z
+*.exe
+*.msi
+*.transferir
+**/Acervo Particular/
+**/Originais/
+_publicacao/
+
+# Arquivos locais de trabalho
+*.tmp
+*.temp
+*.bak
+*.log
+*.psb
+*.idlk
+*.lck
+~$*
+~*.psd
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.idea/
+.vscode/
+__pycache__/
+node_modules/
+.cache/
+dist/
