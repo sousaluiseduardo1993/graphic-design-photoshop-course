@@ -54,6 +54,17 @@ Para ver as peças, abra os arquivos **PNG, WebP, SVG ou PDF**. Para explorar ca
 
 As fichas de estudo e os catálogos sintetizam materiais da formação. O cartaz *Rumo à Suíça* utiliza um recurso de viagem de [macrovector / Freepik](https://www.freepik.com/author/macrovector). As marcas, fotografias e personagens usados nos exercícios pertencem aos respectivos titulares.
 
+## Dados da formação
+
+| Informação | Detalhes |
+| --- | --- |
+| **Curso** | Técnico em Computação Gráfica |
+| **Turma** | 2025.07.24 |
+| **Carga horária** | 1.000 horas |
+| **Instituição** | Senac |
+| **Unidade** | Centro de Educação Profissional Antônio Matias — 903 Sul |
+| **Docentes** | **Giorgia Barreto Lima Parrião** e **Kelly Cristina Lima Cardoso** |
+
 [suica-estudo]: 02%20Photoshop%20-%20Tratamento%20e%20Composi%C3%A7%C3%A3o/04%20Turismo%20-%20Su%C3%AD%C3%A7a/Estudo%20de%20Composi%C3%A7%C3%A3o.png
 [suica-arte]: 02%20Photoshop%20-%20Tratamento%20e%20Composi%C3%A7%C3%A3o/04%20Turismo%20-%20Su%C3%AD%C3%A7a/Atividade%2004%20-%20Rumo%20%C3%A0%20Su%C3%AD%C3%A7a.png
 [suica]: 02%20Photoshop%20-%20Tratamento%20e%20Composi%C3%A7%C3%A3o/04%20Turismo%20-%20Su%C3%AD%C3%A7a
